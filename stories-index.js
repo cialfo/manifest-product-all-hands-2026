@@ -13,57 +13,57 @@
 window.STORIES = [
   // ── Active stories (default order) ──────────────────────────────────────────
   {
-    id: "applications",
-    file: "story-18-applications.html",
-    title: "Cialfo Applications Page",
-    author: "Maitreyi Garg",
+    id: "district",
+    file: "story-23-district.html",
+    title: "District",
+    author: "Punit Aswal",
     section: "Cialfo",
-    tagline: "What do I need to do next?",
-    dateAdded: "2026-11-02",
-    dateUpdated: "2026-11-04",
+    tagline: "Every school, one view",
+    dateAdded: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
-    id: "ukdaops",
-    file: "story-19-ukdaops.html",
-    title: "UK-DA Ops Automations",
-    author: "Sachin Singh",
+    id: "saigeupdates",
+    file: "story-24-saigeupdates.html",
+    title: "Saige Updates",
+    author: "Shaikh Faizan Ahmed",
     section: "Cialfo",
-    tagline: "Automating the operation",
-    dateAdded: "2026-11-02",
-    dateUpdated: "2026-11-03",
+    tagline: "From answers to action",
+    dateAdded: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
-    id: "buvisits",
-    file: "story-20-buvisits.html",
-    title: "BU Visits",
-    author: "Lakshya Kanungo",
+    id: "uniprofile",
+    file: "story-25-uniprofile.html",
+    title: "New University Profile",
+    author: "Talha Javed",
     section: "BridgeU",
-    tagline: "One engine, two brands",
-    dateAdded: "2026-11-02",
-    dateUpdated: "2026-11-04",
+    tagline: "One source of truth",
+    dateAdded: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
-    id: "bugreporter",
-    file: "story-22-bugreporter.html",
-    title: "Cialfo Bug Reporter",
-    author: "Saransh Mishra",
-    section: "Cialfo",
-    tagline: "No more \"can you describe it?\"",
-    dateAdded: "2026-11-02",
-    dateUpdated: "2026-11-04",
+    id: "flowaiupdates",
+    file: "story-26-flowaiupdates.html",
+    title: "Flow AI Updates",
+    author: "Aditya Yadav",
+    section: "FlowAI",
+    tagline: "Course Finder: one word to a shortlist",
+    dateAdded: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
 ];
 
 // ── AGENDA LOCK ──────────────────────────────────────────────────────────────
 // Set to true to lock the agenda to a specific set of stories for presentation.
 const AH26_LOCKED = true;
-const AH26_LOCKED_ORDER = ["applications", "ukdaops", "buvisits", "bugreporter"];
+const AH26_LOCKED_ORDER = ["district", "saigeupdates", "uniprofile", "flowaiupdates"];
 // ─────────────────────────────────────────────────────────────────────────────
 
 // Helpers available everywhere stories-index.js is loaded.
 window.AH26 = window.AH26 || {};
 
-window.AH26.LOCALSTORAGE_KEY = "ah26_agenda_oct";
+window.AH26.LOCALSTORAGE_KEY = "ah26_agenda_nov";
 
 // Read the user's saved config, filling in defaults from STORIES.
 window.AH26.loadConfig = function () {

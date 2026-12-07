@@ -1905,6 +1905,16 @@ html.theme-light .polaroid {
 .people-grid.people-many .polaroid-name {
   font-size: 22px;
 }
+/* 9+ people: smaller cards so two rows of six fit under the label */
+.people-grid.people-crowd {
+  gap: 14px;
+}
+.people-grid.people-crowd .polaroid {
+  width: 132px;
+}
+.people-grid.people-crowd .polaroid-name {
+  font-size: 19px;
+}
 
 /* ═══════════════════════════════════════════════════════════════════
    SPECIAL GUESTS — guest profile slides (index.html)
