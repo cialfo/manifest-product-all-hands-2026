@@ -615,6 +615,7 @@
       Federico: "federico-stamatti.webp",
       "Fraz Ahsan": "fraz-ahsan.webp",
       Haseeb: "haseeb-elahi.webp",
+      Dominique: "dominique-2026.webp",
       Himanshu: "himanshu-jain.webp",
       Hitendra: "hitendra-singh.webp",
       Ishika: "ishika-singh.webp",
