@@ -18,8 +18,9 @@ window.STORIES = [
     title: "District",
     author: "Punit Aswal",
     section: "Cialfo",
+    tagline: "Every school, one view",
     dateAdded: "2026-12-04",
-    dateUpdated: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
     id: "saigeupdates",
@@ -27,8 +28,9 @@ window.STORIES = [
     title: "Saige Updates",
     author: "Shaikh Faizan Ahmed",
     section: "Cialfo",
+    tagline: "From answers to action",
     dateAdded: "2026-12-04",
-    dateUpdated: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
     id: "uniprofile",
@@ -36,8 +38,9 @@ window.STORIES = [
     title: "New University Profile",
     author: "Talha Javed",
     section: "BridgeU",
+    tagline: "One source of truth",
     dateAdded: "2026-12-04",
-    dateUpdated: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
   {
     id: "flowaiupdates",
@@ -45,24 +48,16 @@ window.STORIES = [
     title: "Flow AI Updates",
     author: "Aditya Yadav",
     section: "FlowAI",
+    tagline: "Course Finder: one word to a shortlist",
     dateAdded: "2026-12-04",
-    dateUpdated: "2026-12-04",
-  },
-  {
-    id: "argus",
-    file: "story-27-argus.html",
-    title: "Argus Update",
-    author: "Ashish Kumar",
-    section: "Cialfo",
-    dateAdded: "2026-12-04",
-    dateUpdated: "2026-12-04",
+    dateUpdated: "2026-12-07",
   },
 ];
 
 // ── AGENDA LOCK ──────────────────────────────────────────────────────────────
 // Set to true to lock the agenda to a specific set of stories for presentation.
 const AH26_LOCKED = true;
-const AH26_LOCKED_ORDER = ["district", "saigeupdates", "uniprofile", "flowaiupdates", "argus"];
+const AH26_LOCKED_ORDER = ["district", "saigeupdates", "uniprofile", "flowaiupdates"];
 // ─────────────────────────────────────────────────────────────────────────────
 
 // Helpers available everywhere stories-index.js is loaded.

@@ -702,7 +702,7 @@
     // Size the cards to the team: fewer people, bigger photos (see styles.css).
     const n = names.length;
     grid.classList.add(
-      n <= 3 ? "people-xl" : n === 4 ? "people-lg" : n === 5 ? "people-md" : "people-many"
+      n <= 3 ? "people-xl" : n === 4 ? "people-lg" : n === 5 ? "people-md" : n <= 8 ? "people-many" : "people-crowd"
     );
     names.forEach((name, i) => {
       const card = document.createElement("div");
