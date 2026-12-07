@@ -43,6 +43,16 @@ window.STORIES = [
     dateUpdated: "2026-12-07",
   },
   {
+    id: "exploreprofile",
+    file: "story-27-exploreprofile.html",
+    title: "New University Profile Via Explore",
+    author: "Dominique",
+    section: "Explore",
+    tagline: "See it, edit it, live everywhere",
+    dateAdded: "2026-12-07",
+    dateUpdated: "2026-12-07",
+  },
+  {
     id: "flowaiupdates",
     file: "story-26-flowaiupdates.html",
     title: "Flow AI Updates",
@@ -57,7 +67,7 @@ window.STORIES = [
 // ── AGENDA LOCK ──────────────────────────────────────────────────────────────
 // Set to true to lock the agenda to a specific set of stories for presentation.
 const AH26_LOCKED = true;
-const AH26_LOCKED_ORDER = ["district", "saigeupdates", "uniprofile", "flowaiupdates"];
+const AH26_LOCKED_ORDER = ["district", "saigeupdates", "uniprofile", "exploreprofile", "flowaiupdates"];
 // ─────────────────────────────────────────────────────────────────────────────
 
 // Helpers available everywhere stories-index.js is loaded.
