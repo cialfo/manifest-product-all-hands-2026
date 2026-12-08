@@ -15,7 +15,7 @@ window.STORIES = [
   {
     id: "district",
     file: "story-23-district.html",
-    title: "District",
+    title: "District 1.0",
     author: "Punit Aswal",
     section: "Cialfo",
     tagline: "Every school, one view",
