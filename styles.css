@@ -3185,3 +3185,32 @@ video {
   color: var(--accent);
   white-space: nowrap;
 }
+
+/* Story stats board: full-width headline card above the 2 × 2 grid */
+.stat-grid .stat-card-hero {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 8px 28px;
+  align-items: center;
+}
+.stat-hero-main,
+.stat-hero-side {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.stat-grid .stat-card:nth-child(5) {
+  animation-delay: 1.05s;
+}
+.stat-card-hero .stat-after {
+  font-size: 34px;
+}
+.stat-card-src {
+  font-family: "Montserrat", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  opacity: 0.75;
+}
