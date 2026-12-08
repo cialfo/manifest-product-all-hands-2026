@@ -616,6 +616,8 @@
       "Fraz Ahsan": "fraz-ahsan.webp",
       Haseeb: "haseeb-elahi.webp",
       Dominique: "dominique-2026.webp",
+      Punit: "punit-aswal.webp",
+      "Punit Aswal": "punit-aswal.webp",
       Himanshu: "himanshu-jain.webp",
       Hitendra: "hitendra-singh.webp",
       Ishika: "ishika-singh.webp",
