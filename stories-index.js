@@ -35,7 +35,7 @@ window.STORIES = [
   {
     id: "uniprofile",
     file: "story-25-uniprofile.html",
-    title: "New University Profile",
+    title: "BU New University Profile and Consolidation",
     author: "Talha Javed",
     section: "BridgeU",
     tagline: "One source of truth",
